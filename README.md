@@ -6,6 +6,7 @@ Code for my entries in classmates' Kaggle competitions. One folder per competiti
 |---|---|---|
 | `tone/` | Customer Support Tone Classification | run1, run2, run3 |
 | `title/` | What Makes Title Intresting | run1, run2, run3, run4 |
+| `reply/` | Does the Reply Match the Question | run1, run2 |
 
 ## Scripts
 - `run_text.py`: TF-IDF (word 1-2 grams + char 2-5 grams) + logistic regression or MLP.
